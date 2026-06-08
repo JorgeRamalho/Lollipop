@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lollipop — Engenharia de Prompt para Frameworks, Bibliotecas e Labs. Doce no visual, preciso no prompt. Inicie sua jornada em desenvolvimento e programação.">
+  <meta name="theme-color" content="#0A0612">
+  <meta property="og:title" content="Lollipop — Prompt Engineering Lab">
+  <meta property="og:description" content="Prompt. Build. Evolve. — O universo futurístico da Engenharia de Prompt.">
+  <meta property="og:type" content="website">
+  <title>Lollipop 🍭 — Engenharia de Prompt · Framework · Lab</title>
+  <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/lollipop-logo.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- ═══ CABEÇALHO (rola junto com a página) ═══ -->
+  <header class="site-header" id="siteHeader">
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#" class="nav-brand">
+        <img src="../assets/logo.svg" alt="Lollipop Logo" width="40" height="40">
+        <span class="gradient-text">Lollipop</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#jornada">Jornada</a></li>
+        <li><a href="#lab">Lab</a></li>
+        <li><a href="#api">API</a></li>
+        <li><a href="#comunidade">Comunidade</a></li>
+        <li><a href="#identidade">Marca</a></li>
+        <li><a href="#jornada" class="btn btn-primary">Começar 🚀</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══ DOWNLOAD + LEGENDA — abaixo do header ═══ -->
+  <div class="download-bar">
+    <div class="container download-bar-inner">
+      <p class="download-bar-legend">
+        <span class="legend-emoji" aria-hidden="true">🍭</span>
+        <span class="legend-text">Engenharia de Prompt · Framework · Biblioteca · Lab</span>
+      </p>
+      <div class="hero-actions">
+        <a href="#instalar" class="btn btn-primary">Download</a>
+        <a href="#ide" class="btn btn-secondary">Extensões para IDE</a>
+      </div>
+    </div>
+  </div>
+  </header>
+
+  <!-- ═══ HERO ═══ -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-intro reveal" id="conceito">
+        <p class="legend">Filosofia Lollipop</p>
+        <h2>O <span class="gradient-text">Bootstrap</span> da Engenharia de Prompt</h2>
+        <p>
+          Antes do Bootstrap, devs escreviam CSS do zero. Depois, usaram classes prontas.
+          O Lollipop faz o mesmo com prompts — você programa; nós pensamos em prompt por você.
+        </p>
+      </div>
+    <div class="hero-grid">
+      <div class="hero-content reveal">
+        <h1>
+          <span class="gradient-text">Lollipop</span><br>
+          Prompt Engineering
+        </h1>
+        <p class="tagline">Prompt. Build. Evolve.</p>
+        <p class="lead">
+          <strong>Você não precisa pensar em prompt.</strong> O Lollipop faz isso por você —
+          como o Bootstrap abstrai o CSS3, o Lollipop abstrai toda a Engenharia de Prompt.
+          Você declara intenção; nós aplicamos CoT, RAG, guardrails e templates internamente.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-value" data-count="12000">0</div>
+            <div class="stat-label">Alunos Ativos</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count="48">0</div>
+            <div class="stat-label">Frameworks</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-count="99">0</div>
+            <div class="stat-label">% Uptime API</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-logo-wrap">
+          <div class="hero-orbit"></div>
+          <img src="../assets/logo.svg" alt="Lollipop — pirulito preto dentro de caixa com borda neon">
+        </div>
+      </div>
+    </div>
+    </div>
+  </header>
+
+  <!-- ═══ CONCEITO: COMPARAÇÃO BOOTSTRAP ═══ -->
+  <section class="section conceito-section">
+    <div class="container">
+      <div class="analogy-grid reveal">
+        <div class="analogy-col">
+          <h4>🎨 Bootstrap → CSS3</h4>
+          <div class="code-compare">
+            <p class="caption">Sem Bootstrap (manual)</p>
+            <pre class="mono bad">.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: linear-gradient(...);
+  box-shadow: 0 4px 12px ...;
+}</pre>
+            <p class="caption">Com Bootstrap (abstração)</p>
+            <pre class="mono good">&lt;button class="btn btn-primary"&gt;
+  Enviar
+&lt;/button&gt;</pre>
+          </div>
+        </div>
+        <div class="analogy-arrow">⟷</div>
+        <div class="analogy-col">
+          <h4>🍭 Lollipop → Prompt Engineering</h4>
+          <div class="code-compare">
+            <p class="caption">Sem Lollipop (manual)</p>
+            <pre class="mono bad">system: "Você é um expert..."
+Use chain-of-thought step by step.
+Temperature: 0.3. Few-shot:
+[exemplo1, exemplo2...]
+Guardrail: não invente APIs...</pre>
+            <p class="caption">Com Lollipop (abstração)</p>
+            <pre class="mono good">await lolli.code(
+  'criar validação de email'
+);
+// CoT, RAG, guardrails — internos</pre>
+          </div>
+        </div>
+      </div>
+      <div class="card-grid" style="margin-top: var(--space-10);">
+        <article class="card reveal">
+          <div class="card-icon">🧩</div>
+          <h3>Abstração Total</h3>
+          <p>Templates, técnicas e parâmetros ficam encapsulados. O dev declara intenção, não prompt.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🔌</div>
+          <h3>Plug & Play</h3>
+          <p>Instalação em 1 comando. Extensões para VS Code, Cursor, Windsurf — dia a dia do dev.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🧠</div>
+          <h3>Motor Inteligente</h3>
+          <p>Auto-route detecta se é code, test, debug ou docs — aplica a técnica certa automaticamente.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PESQUISA & DADOS COMPROVADOS ═══ -->
+  <section class="section research-section" id="pesquisa">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">Evidências & Pesquisa</p>
+        <h2>Por que <span class="gradient-text">Abstrair Prompts</span> é Essencial</h2>
+        <p>Dados de mercado, pesquisas acadêmicas e surveys de desenvolvedores comprovam a necessidade de ferramentas como o Lollipop.</p>
+      </div>
+
+      <div class="research-stats reveal" id="researchStats"></div>
+
+      <div class="research-grid reveal">
+        <article class="research-card">
+          <h4>📊 Mercado em Expansão</h4>
+          <p class="research-metric">CAGR ~32,8%</p>
+          <p>Grand View Research estima o mercado de Prompt Engineering em <strong>USD 222,1M (2023)</strong>, projetando <strong>USD 2,06B até 2030</strong> — crescimento de 32,8% ao ano.</p>
+          <a href="https://www.grandviewresearch.com/industry-analysis/prompt-engineering-market-report" target="_blank" rel="noopener" class="source-link">Fonte: Grand View Research ↗</a>
+        </article>
+        <article class="research-card">
+          <h4>👨‍💻 Desenvolvedores & IA (2025)</h4>
+          <p class="research-metric">84% usam IA</p>
+          <p>Stack Overflow Developer Survey 2025: <strong>84%</strong> dos devs usam ou planejam usar ferramentas de IA. Porém, <strong>46% não confiam</strong> na precisão dos outputs — abstração estruturada reduz esse gap.</p>
+          <a href="https://survey.stackoverflow.co/2025" target="_blank" rel="noopener" class="source-link">Fonte: Stack Overflow Survey 2025 ↗</a>
+        </article>
+        <article class="research-card">
+          <h4>🧠 Chain-of-Thought (NeurIPS 2022)</h4>
+          <p class="research-metric">SOTA GSM8K 58%</p>
+          <p>Wei et al. (Google, NeurIPS 2022): CoT é habilidade emergente em modelos ~100B+. PaLM 540B atingiu <strong>58% no GSM8K</strong> — estado da arte na época. O Lollipop aplica CoT internamente, sem expor ao dev.</p>
+          <a href="https://arxiv.org/abs/2201.11903" target="_blank" rel="noopener" class="source-link">Fonte: arXiv 2201.11903 ↗</a>
+        </article>
+        <article class="research-card">
+          <h4>⚠️ Falhas em Projetos de IA</h4>
+          <p class="research-metric">42% abandonados</p>
+          <p>S&P Global 2025: <strong>42% das empresas</strong> abandonaram a maioria dos iniciativas de IA (vs. 17% em 2024). RAND Corporation: taxa de falha em projetos de IA é ~2× maior que projetos de TI tradicionais.</p>
+          <a href="https://www.bestprompt.art/prompt-engineering-market-2025/" target="_blank" rel="noopener" class="source-link">Fonte: S&P Global via análise de mercado ↗</a>
+        </article>
+        <article class="research-card">
+          <h4>🔗 CoT + RAG em Produção</h4>
+          <p class="research-metric">+35–45% qualidade</p>
+          <p>Pesquisas de implementação CoT-RAG indicam melhoria de <strong>35–45%</strong> em respostas complexas, com redução de alucinações via Chain-of-Verification (Dhuliawala et al., 2023).</p>
+          <a href="https://geekyants.com/en-us/blog/teaching-your-rag-system-to-think-a-guide-to-chain-of-thought-retrieval" target="_blank" rel="noopener" class="source-link">Fonte: CoT-RAG Research ↗</a>
+        </article>
+        <article class="research-card">
+          <h4>🎓 Wharton AI Lab (2025)</h4>
+          <p class="research-metric">CoT ≠ sempre melhor</p>
+          <p>Wharton GAIL: CoT melhora performance média em modelos não-reasoning (+4–13%), mas adiciona <strong>20–80% latência</strong>. O Lollipop usa CoT <em>seletivo</em> — só quando necessário.</p>
+          <a href="https://gail.wharton.upenn.edu/research-and-insights/tech-report-chain-of-thought/" target="_blank" rel="noopener" class="source-link">Fonte: Wharton GAIL ↗</a>
+        </article>
+      </div>
+
+      <div class="research-conclusion reveal">
+        <p><strong>Conclusão Lollipop:</strong> O dev não deve dominar CoT, RAG, few-shot e guardrails manualmente — assim como não escreve CSS reset do zero. O Lollipop encapsula pesquisa de ponta em uma API simples: <code class="mono">lolli.do(intent)</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ INSTALAÇÃO SIMPLES ═══ -->
+  <section class="section install-section" id="instalar">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">Setup em 60 segundos</p>
+        <h2>Instalação <span class="gradient-text">Simples</span></h2>
+        <p>Um comando. Sem configurar prompts. Sem YAML de 200 linhas. Como instalar o Bootstrap — copiar, colar, usar.</p>
+      </div>
+      <div class="install-wizard reveal" id="installWizard">
+        <div class="install-steps">
+          <div class="install-step active" data-step="1">
+            <span class="install-num">1</span>
+            <span>Executar installer</span>
+          </div>
+          <div class="install-step" data-step="2">
+            <span class="install-num">2</span>
+            <span>Config automática</span>
+          </div>
+          <div class="install-step" data-step="3">
+            <span class="install-num">3</span>
+            <span>IDE detectada</span>
+          </div>
+          <div class="install-step" data-step="4">
+            <span class="install-num">4</span>
+            <span>Pronto!</span>
+          </div>
+        </div>
+        <div class="install-terminal">
+          <div class="terminal-header">
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-title">PowerShell / Terminal</span>
+          </div>
+          <pre class="terminal-body" id="installTerminal"><span class="prompt">$</span> node installer/install.mjs
+
+  🍭 Lollipop Installer v1.0
+  ─────────────────────────────
+  Bootstrap da Engenharia de Prompt
+
+<span class="prompt">→</span> Diretório do projeto: <span class="cursor-blink">_</span></pre>
+        </div>
+        <button class="btn btn-primary" id="runInstall" style="margin-top: var(--space-6);">Simular Instalação ▶</button>
+        <div class="install-result" id="installResult" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ INTEGRAÇÃO IDE ═══ -->
+  <section class="section ide-section" id="ide">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">High Technology · Dia a Dia do Dev</p>
+        <h2>Extensões para <span class="gradient-text">Sua IDE</span></h2>
+        <p>Lollipop integra-se às IDEs que você já usa. Comandos, atalhos e menu de contexto — sem sair do fluxo de código.</p>
+      </div>
+      <div class="ide-grid reveal">
+        <article class="ide-card supported">
+          <div class="ide-logo">💙</div>
+          <h4>Visual Studio Code</h4>
+          <p>Extensão oficial com Command Palette, status bar e walkthrough de onboarding.</p>
+          <span class="ide-badge">Suportado</span>
+        </article>
+        <article class="ide-card supported">
+          <div class="ide-logo">⚡</div>
+          <h4>Cursor</h4>
+          <p>Compatível via API de extensões VS Code. Ctrl+Shift+L para assistente Lollipop.</p>
+          <span class="ide-badge">Suportado</span>
+        </article>
+        <article class="ide-card supported">
+          <div class="ide-logo">🌊</div>
+          <h4>Windsurf</h4>
+          <p>Detecção automática no installer. Mesmos comandos e keybindings.</p>
+          <span class="ide-badge">Suportado</span>
+        </article>
+        <article class="ide-card planned">
+          <div class="ide-logo">🟠</div>
+          <h4>JetBrains</h4>
+          <p>Plugin em desenvolvimento para IntelliJ, WebStorm e PyCharm.</p>
+          <span class="ide-badge planned">Em breve</span>
+        </article>
+      </div>
+      <div class="ide-commands reveal">
+        <h4>Comandos da Extensão</h4>
+        <div class="api-endpoints">
+          <div class="api-endpoint"><span class="api-method get">⌘</span><span>Ctrl+Shift+L — Perguntar (sem prompt)</span></div>
+          <div class="api-endpoint"><span class="api-method post">⌘</span><span>lollipop.code — Gerar código por intenção</span></div>
+          <div class="api-endpoint"><span class="api-method put">⌘</span><span>Clique direito → Explicar / Refatorar / Testes</span></div>
+          <div class="api-endpoint"><span class="api-method get">⌘</span><span>lollipop.debug — Diagnóstico assistido de erros</span></div>
+        </div>
+        <p class="caption" style="margin-top: var(--space-4);">
+          Baseado na <a href="https://code.visualstudio.com/api" target="_blank" rel="noopener" style="color: var(--lollipop-cyan);">VS Code Extension API</a> — commands, keybindings, walkthroughs e webview sidebar.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SDK @lollipop/core ═══ -->
+  <section class="section sdk-section" id="sdk">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">@lollipop/core</p>
+        <h2>SDK — <span class="gradient-text">Uma Linha, Resultado Pronto</span></h2>
+        <p>A biblioteca central. Importe, declare intenção, receba output. Toda Engenharia de Prompt acontece nos bastidores.</p>
+      </div>
+      <div class="sdk-demo reveal">
+        <div class="sdk-code">
+          <p class="label">Seu código (TypeScript)</p>
+          <pre class="mono" id="sdkCode">import { Lollipop } from '@lollipop/core';
+
+const lolli = new Lollipop({ silent: true });
+
+// Você NÃO escreve prompt:
+const result = await lolli.code(
+  'criar função de validação de CPF'
+);
+
+console.log(result.data);
+// → código pronto, CoT interno aplicado</pre>
+        </div>
+        <div class="sdk-output">
+          <p class="label">O que o Lollipop faz internamente (oculto)</p>
+          <div class="sdk-internal" id="sdkInternal">
+            <span class="tag">chain-of-thought</span>
+            <span class="tag">few-shot</span>
+            <span class="tag">guardrails</span>
+            <span class="tag">structured-output</span>
+            <span class="tag">temperature: 0.3</span>
+            <span class="tag">auto-route: code</span>
+          </div>
+          <button class="btn btn-secondary" id="runSdk" style="margin-top: var(--space-4);">Executar SDK Demo ⚡</button>
+          <pre class="prompt-output" id="sdkOutput" style="margin-top: var(--space-4);">// Clique em Executar para ver o resultado</pre>
+        </div>
+      </div>
+      <div class="sdk-methods reveal">
+        <h4>API do SDK</h4>
+        <div class="card-grid">
+          <article class="card"><h3>lolli.do()</h3><p>Intent genérico com auto-route de tarefa</p></article>
+          <article class="card"><h3>lolli.code()</h3><p>Geração de código com few-shot interno</p></article>
+          <article class="card"><h3>lolli.refactor()</h3><p>Refatoração com CoT + verificação</p></article>
+          <article class="card"><h3>lolli.test()</h3><p>Testes com self-consistency</p></article>
+          <article class="card"><h3>lolli.debug()</h3><p>Diagnóstico com ReAct loop</p></article>
+          <article class="card"><h3>lolli.explain()</h3><p>Explicação didática step-by-step</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ O QUE É PROMPT ENGINEERING ═══ -->
+  <section class="section" id="sobre">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">Universo Prompting</p>
+        <h2>O Futuro da <span class="gradient-text">Engenharia de Prompt</span></h2>
+        <p>
+          Prompt Engineering é a disciplina que transforma intenção humana em instruções
+          precisas para modelos de IA — combinando linguagem, lógica, frameworks e bibliotecas
+          para construir sistemas inteligentes, ágeis e confiáveis.
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="card reveal">
+          <div class="card-icon">🧠</div>
+          <h3>Chain-of-Thought</h3>
+          <p>Raciocínio encadeado que decompõe problemas complexos em passos lógicos e auditáveis.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🔗</div>
+          <h3>RAG & Embeddings</h3>
+          <p>Retrieval-Augmented Generation conecta seu conhecimento ao modelo em tempo real.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🛡️</div>
+          <h3>Guardrails</h3>
+          <p>Validação, filtros e políticas que mantêm outputs seguros e alinhados ao propósito.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">⚙️</div>
+          <h3>Agentes & Tools</h3>
+          <p>Orquestração de ferramentas, APIs e memória para automações autônomas e dinâmicas.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">📐</div>
+          <h3>Prompt Templates</h3>
+          <p>Padrões reutilizáveis com variáveis, few-shot examples e system prompts otimizados.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🔬</div>
+          <h3>Eval & Benchmark</h3>
+          <p>Métricas, A/B testing e loops de refinamento para prompts de produção.</p>
+        </article>
+      </div>
+      <div class="framework-pills reveal">
+        <span class="pill">LangChain</span>
+        <span class="pill">LlamaIndex</span>
+        <span class="pill">Semantic Kernel</span>
+        <span class="pill">Haystack</span>
+        <span class="pill">PromptFlow</span>
+        <span class="pill">AutoGen</span>
+        <span class="pill">CrewAI</span>
+        <span class="pill">DSPy</span>
+        <span class="pill">Guidance</span>
+        <span class="pill">Instructor</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ JORNADA INTERATIVA ═══ -->
+  <section class="section journey" id="jornada">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">Intuição de Construção</p>
+        <h2>Sua <span class="gradient-text">Jornada de Desenvolvimento</span></h2>
+        <p>
+          Responda 3 perguntas e a Lollipop monta seu plano de desenvolvimento —
+          você aprende a programar; o Lollipop cuida dos prompts por você.
+        </p>
+      </div>
+      <div class="journey-wizard reveal" id="journeyWizard">
+        <div class="journey-steps" id="journeySteps">
+          <div class="journey-step active" data-step="0">
+            <div class="step-dot">1</div>
+            <span>Nível</span>
+          </div>
+          <div class="journey-step" data-step="1">
+            <div class="step-dot">2</div>
+            <span>Interesse</span>
+          </div>
+          <div class="journey-step" data-step="2">
+            <div class="step-dot">3</div>
+            <span>Meta</span>
+          </div>
+          <div class="journey-step" data-step="3">
+            <div class="step-dot">4</div>
+            <span>Plano</span>
+          </div>
+        </div>
+        <div class="journey-panel" id="journeyPanel"></div>
+        <div class="journey-nav">
+          <button class="btn btn-ghost" id="journeyPrev" disabled>← Voltar</button>
+          <button class="btn btn-primary" id="journeyNext">Próximo →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROMPT LAB ═══ -->
+  <section class="section prompt-lab" id="lab">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">Lollipop Lab</p>
+        <h2>Playground de <span class="gradient-text">Prompts</span></h2>
+        <p>Experimente templates, tags e parâmetros em tempo real — como no ambiente de produção.</p>
+      </div>
+      <div class="prompt-editor reveal">
+        <div class="prompt-input-wrap">
+          <p class="label" style="margin-bottom: var(--space-3);">System Prompt</p>
+          <textarea id="promptInput" spellcheck="false">Você é um assistente Lollipop especializado em Engenharia de Prompt.
+
+Contexto: {{framework}} · Nível: {{nivel}}
+Tarefa: {{tarefa}}
+
+Responda com:
+1. Análise do prompt
+2. Melhorias sugeridas
+3. Template otimizado</textarea>
+          <div class="prompt-tags">
+            <span class="tag">#chain-of-thought</span>
+            <span class="tag">#few-shot</span>
+            <span class="tag">#role-playing</span>
+            <span class="tag">#structured-output</span>
+            <span class="tag">#temperature-0.7</span>
+          </div>
+          <button class="btn btn-primary" id="runPrompt" style="margin-top: var(--space-4);">Executar Prompt ⚡</button>
+        </div>
+        <div class="prompt-output-wrap">
+          <p class="label" style="margin-bottom: var(--space-3);">Output Simulado</p>
+          <div class="prompt-output" id="promptOutput">// Aguardando execução...
+// A API Lollipop processará seu prompt com latência &lt; 120ms</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ API SERVER ═══ -->
+  <section class="section api-section" id="api">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">API Dinâmica</p>
+        <h2>Server <span class="gradient-text">Ágil & Futurístico</span></h2>
+        <p>Endpoints RESTful para prompts, templates, evals e orquestração de agentes — prontos para produção.</p>
+      </div>
+      <div class="api-grid reveal">
+        <div class="api-endpoints">
+          <div class="api-endpoint">
+            <span class="api-method get">GET</span>
+            <span>/api/v1/prompts</span>
+          </div>
+          <div class="api-endpoint">
+            <span class="api-method post">POST</span>
+            <span>/api/v1/prompts/execute</span>
+          </div>
+          <div class="api-endpoint">
+            <span class="api-method get">GET</span>
+            <span>/api/v1/templates</span>
+          </div>
+          <div class="api-endpoint">
+            <span class="api-method post">POST</span>
+            <span>/api/v1/agents/run</span>
+          </div>
+          <div class="api-endpoint">
+            <span class="api-method put">PUT</span>
+            <span>/api/v1/evals/benchmark</span>
+          </div>
+          <div class="api-endpoint">
+            <span class="api-method get">GET</span>
+            <span>/api/v1/frameworks</span>
+          </div>
+        </div>
+        <div class="api-status" id="apiStatus">
+          <div class="status-indicator">
+            <div class="status-dot"></div>
+            <span class="label">API Status: <strong style="color: var(--success);">Online</strong></span>
+          </div>
+          <div class="api-metrics">
+            <div class="metric">
+              <div class="metric-value" id="metricLatency">—</div>
+              <div class="metric-label">Latência (ms)</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value" id="metricRps">—</div>
+              <div class="metric-label">Req/s</div>
+            </div>
+            <div class="metric">
+              <div class="metric-value" id="metricUptime">99.9%</div>
+              <div class="metric-label">Uptime</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ COMUNIDADE / ALUNOS ═══ -->
+  <section class="section community" id="comunidade">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">Nossa Comunidade</p>
+        <h2>Alunos & Alunas de <span class="gradient-text">Todas as Faixas</span></h2>
+        <p>Do ensino médio à pós-graduação, cursos técnicos e especialistas — todos aprendem prompting na Lollipop.</p>
+      </div>
+      <div class="audience-tabs reveal" id="audienceTabs">
+        <button class="audience-tab active" data-audience="all">Todos 🌐</button>
+        <button class="audience-tab" data-audience="colegial">Colegial 🎒</button>
+        <button class="audience-tab" data-audience="graduacao">Graduação 🎓</button>
+        <button class="audience-tab" data-audience="tecnico">Técnico 🔧</button>
+        <button class="audience-tab" data-audience="especialista">Especialista 🏆</button>
+      </div>
+      <div class="students-grid reveal" id="studentsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ═══ IDENTIDADE / MARCA ═══ -->
+  <section class="section" id="identidade">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">Brand System</p>
+        <h2>Identidade <span class="gradient-text">Lollipop</span></h2>
+        <p>Logo, slogan, paleta, tipografia e mídia — tudo alinhado ao universo futurístico do Prompting.</p>
+      </div>
+      <div class="brand-showcase reveal">
+        <div class="brand-item">
+          <img src="../assets/logo.svg" alt="Logomarca Lollipop" width="80" height="80" style="margin: 0 auto var(--space-4);">
+          <h4>Logomarca — Shadow Box</h4>
+          <p class="caption">Caixa · pirulito · paleta</p>
+          <p style="font-size: var(--text-sm); color: var(--text-muted); margin-top: var(--space-2);">
+            Fora da caixa: transparente. Dentro: só o pirulito em preto, com aura pink · violet · cyan
+          </p>
+        </div>
+        <div class="brand-item">
+          <div class="brand-emoji">🍭⚡🤖</div>
+          <h4>Mascote & Emoji</h4>
+          <p class="caption">🍭 Lolli · ⚡ Spark · 🤖 Agent</p>
+          <p style="font-size: var(--text-sm); color: var(--text-muted); margin-top: var(--space-2);">
+            Personagem: Lolli — pirulito cibernético curioso e mentor
+          </p>
+        </div>
+        <div class="brand-item">
+          <h4 style="font-family: var(--font-display); font-size: var(--text-2xl); color: var(--lollipop-pink);">Prompt. Build. Evolve.</h4>
+          <p class="caption">Slogan Principal</p>
+          <p style="font-size: var(--text-sm); color: var(--text-muted); margin-top: var(--space-4);">
+            Secundário: <em>"Doce no visual, preciso no prompt."</em>
+          </p>
+        </div>
+        <div class="brand-item">
+          <h4>Paleta de Cores</h4>
+          <p class="caption">Sensibilidade futurista</p>
+          <div class="color-swatches">
+            <div><div class="swatch" style="background:#FF3D9A;"></div><div class="swatch-label">#FF3D9A</div></div>
+            <div><div class="swatch" style="background:#7B3FF2;"></div><div class="swatch-label">#7B3FF2</div></div>
+            <div><div class="swatch" style="background:#00F5D4;"></div><div class="swatch-label">#00F5D4</div></div>
+            <div><div class="swatch" style="background:#FFE566;"></div><div class="swatch-label">#FFE566</div></div>
+            <div><div class="swatch" style="background:#0A0612;"></div><div class="swatch-label">#0A0612</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TIPOGRAFIA ═══ -->
+  <section class="section type-showcase" id="tipografia">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="legend">Design Tokens</p>
+        <h2>Sistema de <span class="gradient-text">Tipografia</span></h2>
+        <p>Space Grotesk para títulos, Inter para interface e IBM Plex Mono para código e API.</p>
+      </div>
+      <div class="type-samples reveal">
+        <div class="type-row">
+          <p class="type-meta">Display · Space Grotesk 700 · 72px / 4.5rem · tracking -0.04em</p>
+          <p class="display gradient-text" style="font-size: clamp(2rem, 5vw, 4.5rem);">Lollipop Lab</p>
+        </div>
+        <div class="type-row">
+          <p class="type-meta">H1 · Space Grotesk 700 · 48px / 3rem</p>
+          <h1>Engenharia de Prompt</h1>
+        </div>
+        <div class="type-row">
+          <p class="type-meta">H2 · Space Grotesk 700 · 36px / 2.25rem</p>
+          <h2>Frameworks & Bibliotecas</h2>
+        </div>
+        <div class="type-row">
+          <p class="type-meta">Lead · Inter 400 · 18px / 1.125rem · cor secundária</p>
+          <p class="lead">Texto de apoio para introduções e descrições de seção com leitura confortável em interfaces tech.</p>
+        </div>
+        <div class="type-row">
+          <p class="type-meta">Mono · IBM Plex Mono 400 · 14px — prompts e API</p>
+          <p class="mono" style="color: var(--lollipop-cyan);">const prompt = await lollipop.execute({ template: 'cot-v2', temperature: 0.7 });</p>
+        </div>
+        <div class="type-row">
+          <p class="type-meta">Caption · Inter 500 · 12px · uppercase · tracking 0.05em</p>
+          <p class="caption">Legenda · Badge · Metadata</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-brand">
+            <img src="../assets/logo.svg" alt="" width="36" height="36">
+            <span class="gradient-text">Lollipop</span>
+          </a>
+          <p class="footer-slogan">Prompt. Build. Evolve.</p>
+          <p>Empresa especializada em Engenharia de Prompt para Frameworks, Bibliotecas e Labs. Transformando intuição em código inteligente.</p>
+        </div>
+        <div>
+          <h5>Produto</h5>
+          <ul>
+            <li><a href="#conceito">Conceito Bootstrap</a></li>
+            <li><a href="#instalar">Instalar</a></li>
+            <li><a href="#ide">Extensões IDE</a></li>
+            <li><a href="#sdk">SDK @lollipop/core</a></li>
+            <li><a href="#pesquisa">Pesquisa & Dados</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Aprendizado</h5>
+          <ul>
+            <li><a href="#">Colegial</a></li>
+            <li><a href="#">Graduação</a></li>
+            <li><a href="#">Técnico</a></li>
+            <li><a href="#">Especialistas</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Recursos</h5>
+          <ul>
+            <li><a href="#">Documentação</a></li>
+            <li><a href="#">Templates</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Lollipop · Todos os direitos reservados</span>
+        <span class="footer-emojis">🍭 ⚡ 🤖 🧠 🔬 💜</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../javascript/script.js"></script>
+</body>
+</html>
