@@ -1,0 +1,23 @@
+{
+  "name": "@lollipop/core",
+  "version": "1.0.0",
+  "description": "Lollipop Core — Bootstrap da Engenharia de Prompt. O dev não pensa em prompt; o Lollipop faz isso.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["prompt-engineering", "ai", "lollipop", "llm", "developer-tools"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
