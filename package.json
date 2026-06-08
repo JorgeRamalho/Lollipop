@@ -1,0 +1,22 @@
+{
+  "name": "lollipop",
+  "version": "1.0.0",
+  "description": "Lollipop — Bootstrap da Engenharia de Prompt. O dev não pensa em prompt.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:lollipop": "node installer/install.mjs",
+    "build:core": "npm run build --prefix packages/lollipop-core",
+    "build:extension": "npm run compile --prefix extensions/vscode-lollipop",
+    "dev:react": "npm run dev --prefix react-app",
+    "build:all": "npm run build:core && npm run build:extension && npm run build --prefix react-app"
+  },
+  "workspaces": [
+    "packages/lollipop-core",
+    "extensions/vscode-lollipop",
+    "react-app"
+  ],
+  "keywords": ["prompt-engineering", "lollipop", "ai", "bootstrap", "ide-extension"],
+  "author": "Lollipop Lab",
+  "license": "MIT"
+}
