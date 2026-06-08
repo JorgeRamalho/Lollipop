@@ -1,0 +1,140 @@
+{
+  "name": "lollipop",
+  "displayName": "Lollipop — Prompt Engineering",
+  "description": "Bootstrap da Engenharia de Prompt. O dev não pensa em prompt — o Lollipop faz isso na sua IDE.",
+  "version": "1.0.0",
+  "publisher": "lollipop-lab",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Machine Learning", "Programming Languages", "Other"],
+  "keywords": ["prompt", "ai", "copilot", "lollipop", "llm"],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "lollipop.ask",
+        "title": "Lollipop: Perguntar (sem prompt)",
+        "category": "Lollipop"
+      },
+      {
+        "command": "lollipop.code",
+        "title": "Lollipop: Gerar Código",
+        "category": "Lollipop"
+      },
+      {
+        "command": "lollipop.refactor",
+        "title": "Lollipop: Refatorar Seleção",
+        "category": "Lollipop"
+      },
+      {
+        "command": "lollipop.explain",
+        "title": "Lollipop: Explicar Código",
+        "category": "Lollipop"
+      },
+      {
+        "command": "lollipop.test",
+        "title": "Lollipop: Gerar Testes",
+        "category": "Lollipop"
+      },
+      {
+        "command": "lollipop.debug",
+        "title": "Lollipop: Debug Assistido",
+        "category": "Lollipop"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        { "command": "lollipop.explain", "group": "lollipop@1" },
+        { "command": "lollipop.refactor", "group": "lollipop@2" },
+        { "command": "lollipop.test", "group": "lollipop@3" }
+      ],
+      "commandPalette": [
+        { "command": "lollipop.ask" },
+        { "command": "lollipop.code" },
+        { "command": "lollipop.refactor" },
+        { "command": "lollipop.explain" },
+        { "command": "lollipop.test" },
+        { "command": "lollipop.debug" }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "lollipop.ask",
+        "key": "ctrl+shift+l",
+        "mac": "cmd+shift+l"
+      }
+    ],
+    "configuration": {
+      "title": "Lollipop",
+      "properties": {
+        "lollipop.silent": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ocultar prompts internos — o dev só vê resultados"
+        },
+        "lollipop.autoRoute": {
+          "type": "boolean",
+          "default": true,
+          "description": "Detectar automaticamente o tipo de tarefa (code, test, debug...)"
+        },
+        "lollipop.model": {
+          "type": "string",
+          "default": "lollipop-pro",
+          "description": "Modelo Lollipop a utilizar"
+        }
+      }
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "lollipop-sidebar",
+          "title": "Lollipop",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "lollipop-sidebar": [
+        {
+          "id": "lollipop.panel",
+          "name": "Assistente",
+          "type": "webview"
+        }
+      ]
+    },
+    "walkthroughs": [
+      {
+        "id": "lollipop.welcome",
+        "title": "Bem-vindo ao Lollipop",
+        "description": "Bootstrap da Engenharia de Prompt — você não precisa pensar em prompts",
+        "steps": [
+          {
+            "id": "install",
+            "title": "Instalação",
+            "description": "O Lollipop já está ativo. Use Ctrl+Shift+L para perguntar qualquer coisa — sem escrever prompt.",
+            "media": { "markdown": "media/walkthrough.md" }
+          },
+          {
+            "id": "context",
+            "title": "Menu de Contexto",
+            "description": "Clique direito no código → Lollipop: Explicar, Refatorar ou Gerar Testes.",
+            "media": { "markdown": "media/walkthrough.md" }
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -watch -p ."
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.7.2"
+  }
+}
