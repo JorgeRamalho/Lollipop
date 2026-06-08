@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Lollipop Logo v1">
+  <defs>
+    <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3D9A"/>
+      <stop offset="50%" stop-color="#7B3FF2"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
+    </linearGradient>
+    <linearGradient id="lg2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFE566"/>
+      <stop offset="100%" stop-color="#FF3D9A"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="60" cy="38" r="28" fill="url(#lg)" filter="url(#glow)"/>
+  <circle cx="52" cy="30" r="8" fill="rgba(255,255,255,0.25)"/>
+  <path d="M60 66 L60 108" stroke="url(#lg2)" stroke-width="6" stroke-linecap="round"/>
+  <g stroke="url(#lg)" stroke-width="1.5" opacity="0.8">
+    <line x1="60" y1="38" x2="88" y2="20"/>
+    <line x1="60" y1="38" x2="32" y2="20"/>
+    <line x1="60" y1="38" x2="95" y2="45"/>
+    <line x1="60" y1="38" x2="25" y2="45"/>
+    <circle cx="88" cy="20" r="3" fill="#00F5D4"/>
+    <circle cx="32" cy="20" r="3" fill="#FF3D9A"/>
+    <circle cx="95" cy="45" r="3" fill="#7B3FF2"/>
+    <circle cx="25" cy="45" r="3" fill="#FFE566"/>
+  </g>
+</svg>

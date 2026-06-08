@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Lollipop — pirulito em caixa">
+  <defs>
+    <linearGradient id="boxStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#7B3FF2"/>
+      <stop offset="100%" stop-color="#FF3D9A"/>
+    </linearGradient>
+    <linearGradient id="glowPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3D9A" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FF3D9A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glowCyan" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glowViolet" x1="50%" y1="50%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7B3FF2" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7B3FF2" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="boxClip">
+      <rect x="18" y="18" width="84" height="84" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Caixa: só borda arredondada, interior transparente -->
+  <rect x="16" y="16" width="88" height="88" rx="15"
+    stroke="url(#boxStroke)" stroke-width="2" fill="none"/>
+
+  <!-- Cantos — paleta -->
+  <circle cx="24" cy="24" r="1.5" fill="#00F5D4"/>
+  <circle cx="96" cy="24" r="1.5" fill="#FF3D9A"/>
+  <circle cx="24" cy="96" r="1.5" fill="#7B3FF2"/>
+  <circle cx="96" cy="96" r="1.5" fill="#FFE566"/>
+
+  <!-- Aura colorida atrás do pirulito (não é preto) -->
+  <g clip-path="url(#boxClip)" filter="url(#softGlow)">
+    <ellipse cx="56" cy="52" rx="26" ry="24" fill="url(#glowPink)" transform="rotate(-12 56 52)"/>
+    <ellipse cx="62" cy="58" rx="22" ry="20" fill="url(#glowViolet)" transform="rotate(-12 62 58)"/>
+    <ellipse cx="66" cy="64" rx="18" ry="16" fill="url(#glowCyan)" transform="rotate(-12 66 64)"/>
+  </g>
+
+  <!-- Pirulito: único elemento preto -->
+  <g clip-path="url(#boxClip)" transform="rotate(-12 60 55)">
+    <circle cx="58" cy="46" r="17" fill="#0A0612"/>
+    <rect x="55.5" y="62" width="4.5" height="30" rx="2.25" fill="#0A0612"/>
+  </g>
+</svg>

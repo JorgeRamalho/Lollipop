@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="Lollipop  L-Circuit alternativa">
+  <defs>
+    <linearGradient id="path" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3D9A"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
+    </linearGradient>
+  </defs>
+  <!-- Conceito B: letra L como trilha de circuito contínua -->
+  <path d="M36 88 L36 36 Q36 18 60 18 Q84 18 84 40"
+    stroke="url(#path)" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="84" cy="40" r="5" fill="#00F5D4"/>
+  <circle cx="36" cy="88" r="3" fill="#FF3D9A"/>
+</svg>
